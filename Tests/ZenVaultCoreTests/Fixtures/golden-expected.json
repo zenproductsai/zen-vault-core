@@ -1,0 +1,11 @@
+{
+  "note": "Regenerate from VaultCryptoTests.exportGoldenBackupVectorForCLI. Do not hand-edit.",
+  "masterPassword": "correct horse battery staple",
+  "items": [
+    {"type": "webLogin", "title": "GitHub (work)", "secret": "s3cr3t-Pa55!"},
+    {"type": "secureNote", "title": "Home Wi-Fi", "secret": "wifi: hunter2-network-pass"},
+    {"type": "creditCard", "title": "Visa", "secret": "4111111111111111"},
+    {"type": "wifi", "title": "Router", "secret": "wifi-Pa55word"},
+    {"type": "softwareLicense", "title": "Acme Pro", "secret": "ACME-1234-5678-90AB"}
+  ]
+}
