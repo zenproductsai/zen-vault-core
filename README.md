@@ -1,5 +1,7 @@
 # ZenVaultCore
 
+[![Tests](https://github.com/zenproductsai/zen-vault-core/actions/workflows/tests.yml/badge.svg)](https://github.com/zenproductsai/zen-vault-core/actions/workflows/tests.yml)
+
 The key derivation and sealing code used by [Zen Passwords](https://www.zenproducts.ai/apps/zen-passwords).
 
 This is the part of the app that turns your master password into the key that protects your vault.
@@ -21,6 +23,9 @@ where a mistake would be unrecoverable, which is the part worth showing you.
 There are no dependencies beyond Argon2 itself and, off Apple platforms, swift-crypto. There is no
 network code, no file access, no Keychain, and no state. Every function is pure: the same inputs
 always produce the same key.
+
+The vectors run on every push against both backends, macOS through CryptoKit and Linux through
+swift-crypto, so the cross-platform claim above is checked rather than asserted.
 
 ## Verify it yourself
 
