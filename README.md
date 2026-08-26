@@ -1,4 +1,4 @@
-![ZenVaultCore. The key derivation behind Zen Passwords, in the open. wrapKey equals HKDF of Argon2id of the password XOR HKDF of the Secret Key. Argon2id at up to 256 MiB per guess, tests passing on macOS and Linux, MIT licensed, 220 lines of code.](.github/social-preview.png)
+![ZenVaultCore. The key derivation behind Zen Passwords, in the open. wrapKey equals HKDF of Argon2id of the password XOR HKDF of the Secret Key. Argon2id at up to 256 MiB per guess, tests passing on macOS and Linux, Apache 2.0 licensed, 220 lines of code.](.github/social-preview.png)
 
 # ZenVaultCore
 
@@ -97,4 +97,5 @@ parameters. Everything else is a primitive it calls.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](LICENSE). Apache rather than MIT for the patent grant, which
+protects both you and us, and which a permissive licence without one does not give either of us.
