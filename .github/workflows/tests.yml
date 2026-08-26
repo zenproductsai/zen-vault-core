@@ -1,0 +1,34 @@
+name: Tests
+
+# Runs the golden vectors on every push. The point is not that we see green, it is that anyone
+# reading this repo can see that the vectors pass without taking our word for it or cloning
+# anything. Both jobs run the same six tests against the same fixtures, which were produced by the
+# shipping app rather than by this code.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  apple:
+    # On Apple platforms swift-crypto compiles to nothing and CryptoKit is used directly.
+    name: macOS, via CryptoKit
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: swift test
+        run: swift test
+
+  linux:
+    # Everywhere else the same API is served by swift-crypto over BoringSSL. This job exists to keep
+    # the README honest: it claims the package works off Apple platforms, and a claim nothing
+    # exercises is a claim waiting to be wrong.
+    name: Linux, via swift-crypto
+    runs-on: ubuntu-latest
+    container: swift:6.0
+    steps:
+      - uses: actions/checkout@v4
+      - name: swift test
+        run: swift test
