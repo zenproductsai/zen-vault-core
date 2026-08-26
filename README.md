@@ -1,4 +1,4 @@
-![ZenVaultCore. The key derivation behind Zen Passwords, in the open. wrapKey equals HKDF of Argon2id of the password XOR HKDF of the Secret Key. Argon2id at up to 256 MiB per guess, tests passing on macOS and Linux, MIT licensed, not yet audited.](.github/social-preview.png)
+![ZenVaultCore. The key derivation behind Zen Passwords, in the open. wrapKey equals HKDF of Argon2id of the password XOR HKDF of the Secret Key. Argon2id at up to 256 MiB per guess, tests passing on macOS and Linux, MIT licensed, 220 lines of code.](.github/social-preview.png)
 
 # ZenVaultCore
 
