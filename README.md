@@ -4,7 +4,7 @@
 
 [![Tests](https://github.com/zenproductsai/zen-vault-core/actions/workflows/tests.yml/badge.svg)](https://github.com/zenproductsai/zen-vault-core/actions/workflows/tests.yml)
 
-The key derivation and sealing code used by [Zen Passwords](https://www.zenproducts.ai/apps/zen-passwords).
+The key derivation and sealing code used by [Zen Passwords](https://zenpasswords.com).
 
 This is the part of the app that turns your master password into the key that protects your vault.
 It is published so that anyone can read it, run it, and check that it does what we say it does.
